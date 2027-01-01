@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magic Study AI · Transcript review</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Transcript review</h1>
+<p>Paste one passage per line. Optional time marks look like [02:15]. Use synthetic text for practice. Closing or refreshing clears the app’s working state.</p>
+<textarea id="source" aria-label="Transcript" rows="6" maxlength="200000" autocomplete="off" spellcheck="false"></textarea>
+<button id="start">Start a new session</button>
+<span id="status" role="status"></span>
+<section id="workspace" hidden>
+<label>Search passages and notes <input id="query" maxlength="120" autocomplete="off"></label>
+<button id="practice">Practice cards</button>
+<button id="save">Save all as plain text</button>
+<p id="progress"></p>
+<div id="results"></div>
+</section>
+</main>
+<script src="study.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

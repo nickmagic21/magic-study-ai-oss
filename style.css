@@ -1,0 +1,8 @@
+body { margin: auto; max-width: 46rem; padding: 1rem; background: #f5f6ef; color: #173c36; font: 1rem/1.5 system-ui; }
+article { background: white; margin: 1rem 0; padding: 1rem; border-left: 4px solid #227b65; overflow-wrap: anywhere; }
+input, textarea, button { font: inherit; margin: .35rem 0; padding: .5rem; border: 1px solid #65847c; border-radius: .35rem; }
+textarea, input { display: block; width: 100%; box-sizing: border-box; }
+button { color: white; background: #165b50; cursor: pointer; margin-right: .4rem; }
+button:hover { background: #123e38; }
+section { margin-top: 1.5rem; }
+p { white-space: pre-wrap; }
